@@ -13,4 +13,4 @@ API як такий не використовується. Інформація 
         f.write(str(page))
 
 
-kanji_get('https://jisho.org/api/v1/search/words?keyword=ice')
+    kanji_get('https://jisho.org/api/v1/search/words?keyword=ice')
