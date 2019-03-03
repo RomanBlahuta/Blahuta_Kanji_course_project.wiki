@@ -43,3 +43,11 @@ API як такий не використовується. Інформація 
         page = requests.get(url).content.decode('utf-8')
         f.write(str(page))
     kanji_get('https://jisho.org/api/v1/search/words?keyword=ice')
+
+== Вимоги на систему ==
+
+'''Спонсор проекту (Project Sponsor)'''
+'''Бізнес потреба (Business Need)'''
+'''Бізнес вимоги (Business Requirements)'''
+'''Бізнес вигоди (Business Value)'''
+'''Питання та обмеження (Special Issues or Constraints)'''
