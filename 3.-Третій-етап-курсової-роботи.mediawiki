@@ -19,6 +19,8 @@
 ==KanjiSet==
 
 '''''Детальну інформацію параметрів, атрибутів та методів можна переглянути у діаграмі класів у даному репозиторії.'''''
+
+Посилання на діаграму
 https://github.com/RomanBlahuta/Blahuta_Kanji_course_project/blob/master/Diagrams/KanjiProjectADTs.jpg
 
 
