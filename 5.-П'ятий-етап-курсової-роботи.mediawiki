@@ -6,4 +6,6 @@
 
 == Хостинг ==
 Додаток користується хостингом pythonanywhere
+Посилання на веб-додаток:
 
+http://blahutaroman.pythonanywhere.com/
