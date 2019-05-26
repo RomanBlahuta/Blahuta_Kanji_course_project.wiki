@@ -16,3 +16,4 @@ http://blahutaroman.pythonanywhere.com/
 == Відео-презентація ==
 Відео із презентацією додатку розміщене тут
 https://drive.google.com/open?id=1CQ6v-4jeiZ8zGdGxmw9392DU7iR6b7s5
+Завантажте його для перегляду.
